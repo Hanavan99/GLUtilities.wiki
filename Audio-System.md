@@ -1,4 +1,3 @@
-# Audio System
 The audio system is located in the `com.glutilities.audio` package, and makes the loading and playback of sounds using OpenAL much easier.
 
 ## Primary Classes
